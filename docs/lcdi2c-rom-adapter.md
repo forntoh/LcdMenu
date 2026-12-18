@@ -25,7 +25,7 @@ LcdMenu menu(renderer);
 KeyboardAdapter keyboard(&menu, &Serial);
 MENU_SCREEN(mainScreen, mainItems,
     ITEM_BASIC("Kühlung"),
-    ITEM_BASIC("Temperatur"),
+    ITEM_BASIC("Temperatur"),  // codespell:ignore temperatur
     ITEM_BASIC("Menü"));
 
 void setup() {

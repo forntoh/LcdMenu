@@ -158,8 +158,11 @@ class MenuRenderer {
      */
     virtual uint8_t getEffectiveCols() const = 0;
 
+    // Bytes occupied by one display cell; legacy renderers use one byte.
+    virtual uint8_t textUnitSize(const char* text) const { return text && *text ? 1 : 0; }
+
     // Label length in display cells (legacy renderers retain byte semantics).
-    virtual size_t textLength(const char* text) const { return strlen(text); }
+    virtual size_t textLength(const char* text) const { return text ? strlen(text) : 0; }
 };
 
 #endif  // MENU_RENDERER_H

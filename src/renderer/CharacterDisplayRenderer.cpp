@@ -75,17 +75,21 @@ void CharacterDisplayRenderer::drawItem(const char* text, const char* value, boo
     if (hasFocus) moveCursor(cursorColEnd, cursorRow);
 }
 
+uint8_t CharacterDisplayRenderer::textUnitSize(const char* text) const {
+    return text && *text ? static_cast<const CharacterDisplayInterface*>(display)->textUnitSize(text) : 0;
+}
+
 size_t CharacterDisplayRenderer::textLength(const char* text) const {
-    const auto* characterDisplay = static_cast<const CharacterDisplayInterface*>(display);
     size_t cells = 0;
-    while (*text) {
-        text += characterDisplay->textUnitSize(text);
+    while (text && *text) {
+        text += textUnitSize(text);
         ++cells;
     }
     return cells;
 }
 
 void CharacterDisplayRenderer::drawText(const char* text, uint8_t& col, uint8_t shift) {
+    if (!text) return;
     auto* characterDisplay = static_cast<CharacterDisplayInterface*>(display);
     if (hasFocus) {
         while (shift && *text) {
