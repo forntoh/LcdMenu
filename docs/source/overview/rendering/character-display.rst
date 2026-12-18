@@ -15,6 +15,14 @@ The renderer supports the following features:
 
 The renderer is easy to use and provides a number of options for customizing the display.
 
+For accented and multilingual menu labels, see
+:doc:`UTF-8 on character LCDs <utf8-rom-adapter>`.
+
+.. toctree::
+    :hidden:
+
+    utf8-rom-adapter
+
 How to use the character display renderer
 -----------------------------------------
 
