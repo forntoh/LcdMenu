@@ -184,7 +184,7 @@ class BaseItemManyWidgets : public MenuItem, public GraphicalMenuItem {
                 activeSegmentLength = index > widgetStart ? static_cast<uint8_t>(index - widgetStart) : 0;
 
                 const char* label = text == NULL ? "" : text;
-                int16_t valueArea = static_cast<int16_t>(renderer->getEffectiveCols()) - static_cast<int16_t>(strlen(label)) - 1;
+                int16_t valueArea = static_cast<int16_t>(renderer->getEffectiveCols()) - static_cast<int16_t>(renderer->textLength(label)) - 1;
                 int16_t shift = static_cast<int16_t>(index) - valueArea;
                 renderer->viewShift = shift > 0 ? static_cast<uint8_t>(shift) : 0;
 

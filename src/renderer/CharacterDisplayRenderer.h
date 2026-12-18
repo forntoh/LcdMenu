@@ -101,6 +101,7 @@ class CharacterDisplayRenderer : public MenuRenderer {
      * @param padWithBlanks A flag indicating whether to pad the text with spaces.
      */
     void drawItem(const char* text, const char* value, bool padWithBlanks) override;
+    size_t textLength(const char* text) const override;
     void draw(uint8_t byte) override;
     void drawBlinker() override;
     void clearBlinker() override;

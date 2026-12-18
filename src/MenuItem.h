@@ -111,7 +111,7 @@ class MenuItem {
      */
     inline uint8_t getViewSize(MenuRenderer* renderer) const {
         const char* label = text == NULL ? "" : text;
-        int16_t viewSize = static_cast<int16_t>(renderer->getEffectiveCols()) - static_cast<int16_t>(strlen(label)) - 1 + renderer->viewShift;
+        int16_t viewSize = static_cast<int16_t>(renderer->getEffectiveCols()) - static_cast<int16_t>(renderer->textLength(label)) - 1 + renderer->viewShift;
         return viewSize > 0 ? static_cast<uint8_t>(viewSize) : 0;
     };
     /**

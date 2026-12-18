@@ -157,6 +157,9 @@ class MenuRenderer {
      * @return The horizontal space available for displaying content.
      */
     virtual uint8_t getEffectiveCols() const = 0;
+
+    // Label length in display cells (legacy renderers retain byte semantics).
+    virtual size_t textLength(const char* text) const { return strlen(text); }
 };
 
 #endif  // MENU_RENDERER_H
