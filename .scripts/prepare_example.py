@@ -30,6 +30,18 @@ if __name__ == "__main__":
     with open(new_file_path, 'r') as f:
         content = f.read()
         if re.search(r'^\s*(?:Button|ButtonAdapter|AnalogButtonAdapter)\s+', content, re.MULTILINE):
+            if os.path.basename(file_path) == 'ButtonAdapter.ino':
+                # Match the shared Wokwi diagram without changing the example
+                # sketch or its hold-to-repeat parameters.
+                pins = {'upBtn': 25, 'downBtn': 26, 'enterBtn': 27}
+                content = re.sub(
+                    r'^(\s*Button\s+(upBtn|downBtn|enterBtn)\s*\(\s*)\d+(?=\s*[,\)])',
+                    lambda match: match.group(1) + str(pins[match.group(2)]),
+                    content,
+                    flags=re.MULTILINE,
+                )
+                with open(new_file_path, 'w') as output:
+                    output.write(content)
             print(new_file_path)
             sys.exit(0)
 
