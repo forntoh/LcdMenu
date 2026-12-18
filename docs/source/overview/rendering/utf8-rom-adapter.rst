@@ -53,7 +53,7 @@ your display. The example uses serial keyboard input at 9600 baud.
     }
 
 Choosing a different ROM
------------------------
+------------------------
 
 Pass the table and its corresponding letter count to ``LCDI2C_ROMAdapter``.
 Besides ``LatinROMLetters``, the multilingual library provides tables such as
