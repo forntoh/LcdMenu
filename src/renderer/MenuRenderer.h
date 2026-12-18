@@ -122,6 +122,9 @@ class MenuRenderer {
      */
     uint8_t getCursorRow() const;
 
+    /** Whether the row currently being drawn is the selected menu item. */
+    bool isFocused() const { return hasFocus; }
+
     /**
      * @brief Gets the maximum number of rows in the display.
      * @return Maximum number of rows.

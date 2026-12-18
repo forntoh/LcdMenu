@@ -112,6 +112,19 @@ int main() {
     assert((bytes == std::vector<uint8_t>{'>','A',':','A','B','C'}));
     bytes.clear();
 
+    // Another row may be edited while this input is drawn. It must still
+    // display its full UTF-8 value without clipping at a byte boundary.
+    MenuItem::beginEdit();
+    renderer.unfocus();
+    input.draw(&renderer);
+    assert((bytes == std::vector<uint8_t>{' ','A',':',0x84,0x94,0x81}));
+    bytes.clear();
+    renderer.focus(0);
+    asciiInput.draw(&renderer);
+    assert((bytes == std::vector<uint8_t>{'<','A',':','A','B','C'}));
+    bytes.clear();
+    MenuItem::endEdit();
+
     PlainDisplay plain;
     FocusedRenderer legacy(&plain);
     legacy.focus(0);

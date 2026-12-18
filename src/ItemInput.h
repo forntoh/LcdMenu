@@ -230,9 +230,10 @@ class ItemInput : public MenuItem, public GraphicalMenuItem {
         // by display cells, so multibyte text is not cut in the middle.
         const size_t length = strlen(value);
         const char* start = value + (view < length ? view : length);
+        const bool editingThisItem = MenuItem::isEditing() && renderer->isFocused();
         size_t byteCount = 0;
         for (uint8_t cell = 0; cell < viewSize && start[byteCount]; ++cell) {
-            byteCount += MenuItem::isEditing() ? 1 : renderer->textUnitSize(start + byteCount);
+            byteCount += editingThisItem ? 1 : renderer->textUnitSize(start + byteCount);
         }
         char* vbuf = new char[byteCount + 1];
         memcpy(vbuf, start, byteCount);

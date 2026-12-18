@@ -70,6 +70,10 @@ What this adapter supports
   cells rather than UTF-8 bytes.
 - Each character must fit in a single ROM cell. The adapter does not
   create custom glyphs, combine accents, or compose multi-cell characters.
-- Use ASCII for editable input values. UTF-8 text editing is not supported.
+- Use ASCII for editable input and widget values. UTF-8 text editing is
+  not supported.
+- Formatted values produced by ``ITEM_VALUE`` use the existing 63-byte text
+  buffer limit (excluding the terminator). Keep formatted UTF-8 values within
+  this limit to avoid truncating a multibyte character.
 - Let LcdMenu manage the display while the menu is active. The driver's
   automatic printing can move the cursor out of position.
