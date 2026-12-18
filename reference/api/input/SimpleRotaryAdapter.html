@@ -26,14 +26,14 @@
 <meta content="SimpleRotaryAdapter | LcdMenu" name="twitter:title"/>
 <link href="../../../_static/pygments.css?v=0a3749eb" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/pygments_dark.css" id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/theme.css?v=d6d7c91b" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/sphinx-design.min.css?v=95c83b7e" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/theme.css?v=009055c6" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/sphinx-design.min.css?v=6a604523" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/custom.css" rel="stylesheet" type="text/css"/>
-<link href="../../../_static/awesome-sphinx-design.css?v=a81faafa" rel="stylesheet" type="text/css"/>
+<link href="../../../_static/awesome-sphinx-design.css?v=b41b1d54" rel="stylesheet" type="text/css"/>
 <link href="../../../_static/favicon.png" rel="icon"/>
 <link href="../../../search.html" rel="search" title="Search"/>
 <link href="../../../genindex.html" rel="index" title="Index"/>
-<link href="JoystickAdapter.html" rel="next" title="JoystickAdapter"/>
+<link href="RepeatState.html" rel="next" title="RepeatState"/>
 <link href="AnalogButtonAdapter.html" rel="prev" title="AnalogButtonAdapter"/>
 </head>
 <body :class="{ 'overflow-hidden': showSidebar }" @scroll.window="showScrollTop = pageYOffset &gt; 100" class="min-h-screen font-sans antialiased bg-background text-foreground" x-data="{ showSidebar: false, showScrollTop: false }">
@@ -140,56 +140,56 @@
 <ul class="current">
 <li class="toctree-l1" x-data="{ expanded: $el.classList.contains('current') ? true : false }"><a :class="{ 'expanded' : expanded }" @click="expanded = !expanded" class="reference internal expandable" href="../../samples/index.html">Code samples<button @click.prevent.stop="expanded = !expanded" type="button" x-cloak=""><span class="sr-only"></span><svg fill="currentColor" height="18px" stroke="none" viewbox="0 0 24 24" width="18px" xmlns="http://www.w3.org/2000/svg"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path></svg></button></a><ul x-cloak="" x-show="expanded">
 <li class="toctree-l2"><a class="reference internal" href="../../samples/pcf8574_i2c.html">pcf8574_i2c</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/KeyboardAdapter.html">KeyboardAdapter</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../samples/RTOS.html">RTOS</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/ButtonAdapter.html">ButtonAdapter</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/ItemLabel.html">ItemLabel</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/DynamicMenu.html">DynamicMenu</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/KeypadShield.html">KeypadShield</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/IntFloatValues.html">IntFloatValues</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/ViewShifting.html">ViewShifting</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/InputRotary.html">InputRotary</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/ST7920_SPI.html">ST7920_SPI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/CharsetInput.html">CharsetInput</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/UseByRef.html">UseByRef</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/SubMenu.html">SubMenu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/List.html">List</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/SimpleInput.html">SimpleInput</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/MenuTimeout.html">MenuTimeout</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../samples/ItemValue.html">ItemValue</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/JoystickAdapter.html">JoystickAdapter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/ItemLabel.html">ItemLabel</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/ItemBack.html">ItemBack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/DynamicMenu.html">DynamicMenu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/IntFloatValues.html">IntFloatValues</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../samples/Widgets.html">Widgets</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../samples/ButtonWithRotaryAdapter.html">ButtonWithRotaryAdapter</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/SimpleInput.html">SimpleInput</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/SSD1803A_I2C.html">SSD1803A_I2C</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/CharsetInput.html">CharsetInput</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/List.html">List</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/Callbacks.html">Callbacks</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/ST7920_SPI.html">ST7920_SPI</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/SubMenu.html">SubMenu</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/JoystickAdapter.html">JoystickAdapter</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/MenuTimeout.html">MenuTimeout</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/UseByRef.html">UseByRef</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/InputRotary.html">InputRotary</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/SSD1306_I2C.html">SSD1306_I2C</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/Basic.html">Basic</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/ItemBack.html">ItemBack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/ViewShifting.html">ViewShifting</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../samples/SimpleRotary.html">SimpleRotary</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../samples/KeyboardAdapter.html">KeyboardAdapter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/Callbacks.html">Callbacks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/Basic.html">Basic</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/KeypadShield.html">KeypadShield</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/ButtonAdapter.html">ButtonAdapter</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/SSD1803A_I2C.html">SSD1803A_I2C</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../samples/SSD1306_I2C.html">SSD1306_I2C</a></li>
 </ul>
 </li>
 <li class="toctree-l1 current" x-data="{ expanded: $el.classList.contains('current') ? true : false }"><a :class="{ 'expanded' : expanded }" @click="expanded = !expanded" class="reference internal expandable" href="../index.html">API reference<button @click.prevent.stop="expanded = !expanded" type="button" x-cloak=""><span class="sr-only"></span><svg fill="currentColor" height="18px" stroke="none" viewbox="0 0 24 24" width="18px" xmlns="http://www.w3.org/2000/svg"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"></path></svg></button></a><ul class="current" x-show="expanded">
-<li class="toctree-l2"><a class="reference internal" href="../ItemRange.html">ItemRange</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../ItemInput.html">ItemInput</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../ItemWidget.html">ItemWidget</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../BaseItemZeroWidget.html">BaseItemZeroWidget</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../ItemCommand.html">ItemCommand</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../ItemBack.html">ItemBack</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ItemCommand.html">ItemCommand</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ItemInput.html">ItemInput</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ItemRange.html">ItemRange</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ItemToggle.html">ItemToggle</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../ItemList.html">ItemList</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../MenuScreen.html">MenuScreen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../ItemWidget.html">ItemWidget</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../ItemLabel.html">ItemLabel</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../MenuItem.html">MenuItem</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../ItemValue.html">ItemValue</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../LcdMenu.html">LcdMenu</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../ItemSubMenu.html">ItemSubMenu</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../ItemBool.html">ItemBool</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../BaseItemZeroWidget.html">BaseItemZeroWidget</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../ItemInputCharset.html">ItemInputCharset</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../BaseItemManyWidgets.html">BaseItemManyWidgets</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../ItemToggle.html">ItemToggle</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../display/index.html">display</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../MenuItem.html">MenuItem</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../MenuScreen.html">MenuScreen</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../widget/index.html">widget</a></li>
 <li class="toctree-l2 current"><a class="reference internal" href="index.html">input</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../renderer/index.html">renderer</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../widget/index.html">widget</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../display/index.html">display</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../../migration/index.html">Migration</a></li>
@@ -260,11 +260,20 @@
 <p>This value defines the duration (in milliseconds) that a button must be pressed to be considered a long press. The default value is 1000 milliseconds. </p>
 </dd></dl>
 <dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.SIMPLE_ROTARY_BUTTON_DEBOUNCE_DELAY">
+<span class="target" id="SimpleRotaryAdapter_8h_1a69578c9a6464c782b28a3bc97db13e69"></span><span class="sig-name descname"><span class="n"><span class="pre">SIMPLE_ROTARY_BUTTON_DEBOUNCE_DELAY</span></span></span><a class="headerlink" href="#c.SIMPLE_ROTARY_BUTTON_DEBOUNCE_DELAY" title="Link to this definition" x-intersect.margin.0%.0%.-70%.0%="activeSection = '#c.SIMPLE_ROTARY_BUTTON_DEBOUNCE_DELAY'"><svg height="1em" viewbox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"></path></svg></a><br/></dt>
+<dd><p>Threshold for detecting a double press in milliseconds. </p>
+<p>This value defines the maximum time interval (in milliseconds) between two consecutive button presses to be considered a double press.</p>
+<p>SimpleRotary samples button state every 200ms internally, so thresholds below 500ms are too short for reliable double-press detection. To keep BACKSPACE usable out of the box, the adapter clamps positive values below that minimum. </p>
+</dd></dl>
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD">
+<span class="target" id="SimpleRotaryAdapter_8h_1a3f3d68915af07147f386ba86760f1df3"></span><span class="sig-name descname"><span class="n"><span class="pre">SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD</span></span></span><a class="headerlink" href="#c.SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD" title="Link to this definition" x-intersect.margin.0%.0%.-70%.0%="activeSection = '#c.SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD'"><svg height="1em" viewbox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"></path></svg></a><br/></dt>
+<dd></dd></dl>
+<dl class="cpp macro">
 <dt class="sig sig-object cpp" id="c.DOUBLE_PRESS_THRESHOLD">
 <span class="target" id="SimpleRotaryAdapter_8h_1a9bc934030eca40f86bcf106aab65ed90"></span><span class="sig-name descname"><span class="n"><span class="pre">DOUBLE_PRESS_THRESHOLD</span></span></span><a class="headerlink" href="#c.DOUBLE_PRESS_THRESHOLD" title="Link to this definition" x-intersect.margin.0%.0%.-70%.0%="activeSection = '#c.DOUBLE_PRESS_THRESHOLD'"><svg height="1em" viewbox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"></path></svg></a><br/></dt>
-<dd><p>Threshold for detecting a double press in milliseconds. </p>
-<p>This value defines the maximum time interval (in milliseconds) between two consecutive button presses to be considered a double press. The default value is 300 milliseconds. </p>
-</dd></dl>
+<dd></dd></dl>
 </div>
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv419SimpleRotaryAdapter">
@@ -279,7 +288,7 @@
 <li><p>Double press for backspacing</p></li>
 </ul>
 </p>
-<p>The values for long press duration (defined as LONG_PRESS_DURATION) and double press threshold (defined as DOUBLE_PRESS_THRESHOLD) can be overwritten by defining new ones with #define.</p>
+<p>The values for long press duration (defined as #LONG_PRESS_DURATION) and double press threshold (defined as #DOUBLE_PRESS_THRESHOLD) can be overwritten by defining new ones with #define.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Param menu<span class="colon">:</span></dt>
 <dd class="field-odd"><p>Pointer to the <a class="reference internal" href="../LcdMenu.html#classLcdMenu"><span class="std std-ref">LcdMenu</span></a> instance that this adapter will control. </p>
@@ -314,6 +323,13 @@
 <span id="_CPPv3N19SimpleRotaryAdapter7encoderE"></span><span id="_CPPv2N19SimpleRotaryAdapter7encoderE"></span><span id="SimpleRotaryAdapter::encoder__SimpleRotaryP"></span><span class="target" id="classSimpleRotaryAdapter_1add8d3ee7d30eab77b4d5569365e31fb6"></span><span class="n"><span class="pre">SimpleRotary</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">encoder</span></span></span><a class="headerlink" href="#_CPPv4N19SimpleRotaryAdapter7encoderE" title="Link to this definition" x-intersect.margin.0%.0%.-70%.0%="activeSection = '#_CPPv4N19SimpleRotaryAdapter7encoderE'"><svg height="1em" viewbox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"></path></svg></a><br/></dt>
 <dd></dd></dl>
 </div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-private-static-attributes">Private Static Attributes</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N19SimpleRotaryAdapter20doublePressThresholdE">
+<span id="_CPPv3N19SimpleRotaryAdapter20doublePressThresholdE"></span><span id="_CPPv2N19SimpleRotaryAdapter20doublePressThresholdE"></span><span id="SimpleRotaryAdapter::doublePressThreshold__unsigned-l"></span><span class="target" id="classSimpleRotaryAdapter_1acbac238b764a57afadc317b6553c1098"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="k"><span class="pre">constexpr</span></span><span class="w"> </span><span class="kt"><span class="pre">unsigned</span></span><span class="w"> </span><span class="kt"><span class="pre">long</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">doublePressThreshold</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">DOUBLE_PRESS_THRESHOLD</span></span><span class="w"> </span><span class="o"><span class="pre">==</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="w"> </span><span class="o"><span class="pre">?</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="w"> </span><span class="o"><span class="pre">:</span></span><span class="w"> </span><span class="p"><span class="pre">(</span></span><span class="n"><span class="pre">DOUBLE_PRESS_THRESHOLD</span></span><span class="w"> </span><span class="o"><span class="pre">&lt;</span></span><span class="w"> </span><span class="n"><span class="pre">SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD</span></span><span class="w"> </span><span class="o"><span class="pre">?</span></span><span class="w"> </span><span class="n"><span class="pre">SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD</span></span><span class="w"> </span><span class="o"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">DOUBLE_PRESS_THRESHOLD</span></span><span class="p"><span class="pre">)</span></span><a class="headerlink" href="#_CPPv4N19SimpleRotaryAdapter20doublePressThresholdE" title="Link to this definition" x-intersect.margin.0%.0%.-70%.0%="activeSection = '#_CPPv4N19SimpleRotaryAdapter20doublePressThresholdE'"><svg height="1em" viewbox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"></path></svg></a><br/></dt>
+<dd></dd></dl>
+</div>
 </dd></dl>
 </section>
 </div><div class="flex justify-between items-center pt-6 mt-12 border-t border-border gap-4">
@@ -326,8 +342,8 @@
       </a>
 </div>
 <div class="ml-auto">
-<a class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors border border-input hover:bg-accent hover:text-accent-foreground py-2 px-4" href="JoystickAdapter.html">
-        JoystickAdapter
+<a class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors border border-input hover:bg-accent hover:text-accent-foreground py-2 px-4" href="RepeatState.html">
+        RepeatState
         <svg class="ml-2 h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <polyline points="9 18 15 12 9 6"></polyline>
 </svg>
@@ -337,6 +353,8 @@
 <div class="sticky top-16 -mt-10 max-h-[calc(100vh-5rem)] h-full overflow-y-auto pt-6 space-y-2"><p class="font-medium">On this page</p>
 <ul>
 <li><a :data-current="activeSection === '#c.LONG_PRESS_DURATION'" class="reference internal" href="#c.LONG_PRESS_DURATION"><code class="docutils literal notranslate"><span class="pre">LONG_PRESS_DURATION</span></code></a></li>
+<li><a :data-current="activeSection === '#c.SIMPLE_ROTARY_BUTTON_DEBOUNCE_DELAY'" class="reference internal" href="#c.SIMPLE_ROTARY_BUTTON_DEBOUNCE_DELAY"><code class="docutils literal notranslate"><span class="pre">SIMPLE_ROTARY_BUTTON_DEBOUNCE_DELAY</span></code></a></li>
+<li><a :data-current="activeSection === '#c.SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD'" class="reference internal" href="#c.SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD"><code class="docutils literal notranslate"><span class="pre">SIMPLE_ROTARY_MIN_DOUBLE_PRESS_THRESHOLD</span></code></a></li>
 <li><a :data-current="activeSection === '#c.DOUBLE_PRESS_THRESHOLD'" class="reference internal" href="#c.DOUBLE_PRESS_THRESHOLD"><code class="docutils literal notranslate"><span class="pre">DOUBLE_PRESS_THRESHOLD</span></code></a></li>
 <li><a :data-current="activeSection === '#_CPPv419SimpleRotaryAdapter'" class="reference internal" href="#_CPPv419SimpleRotaryAdapter"><code class="docutils literal notranslate"><span class="pre">SimpleRotaryAdapter</span></code></a><ul>
 <li><a :data-current="activeSection === '#_CPPv4N19SimpleRotaryAdapter19SimpleRotaryAdapterEP7LcdMenuP12SimpleRotary'" class="reference internal" href="#_CPPv4N19SimpleRotaryAdapter19SimpleRotaryAdapterEP7LcdMenuP12SimpleRotary"><code class="docutils literal notranslate"><span class="pre">SimpleRotaryAdapter()</span></code></a></li>
@@ -344,6 +362,7 @@
 <li><a :data-current="activeSection === '#_CPPv4N19SimpleRotaryAdapter13lastPressTimeE'" class="reference internal" href="#_CPPv4N19SimpleRotaryAdapter13lastPressTimeE"><code class="docutils literal notranslate"><span class="pre">lastPressTime</span></code></a></li>
 <li><a :data-current="activeSection === '#_CPPv4N19SimpleRotaryAdapter12pendingEnterE'" class="reference internal" href="#_CPPv4N19SimpleRotaryAdapter12pendingEnterE"><code class="docutils literal notranslate"><span class="pre">pendingEnter</span></code></a></li>
 <li><a :data-current="activeSection === '#_CPPv4N19SimpleRotaryAdapter7encoderE'" class="reference internal" href="#_CPPv4N19SimpleRotaryAdapter7encoderE"><code class="docutils literal notranslate"><span class="pre">encoder</span></code></a></li>
+<li><a :data-current="activeSection === '#_CPPv4N19SimpleRotaryAdapter20doublePressThresholdE'" class="reference internal" href="#_CPPv4N19SimpleRotaryAdapter20doublePressThresholdE"><code class="docutils literal notranslate"><span class="pre">doublePressThreshold</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -367,7 +386,7 @@
 <script src="../../../_static/documentation_options.js?v=7f41d439"></script>
 <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
 <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-<script defer="defer" src="../../../_static/theme.js?v=5db23cf8"></script>
-<script src="../../../_static/design-tabs.js?v=f930bc37"></script>
+<script defer="defer" src="../../../_static/theme.js?v=49cc6205"></script>
+<script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
 </body>
 </html>
