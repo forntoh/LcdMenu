@@ -43,14 +43,14 @@ void CharacterDisplayRenderer::drawItem(const char* text, const char* value, boo
     drawText(text, cursorCol, viewShift);
 
     // Draw colon separator if value is present and within bounds
-    if (value && cursorCol < availableColumns && (!hasFocus || viewShift < strlen(text) + 1)) {
+    if (value && cursorCol < availableColumns && (!hasFocus || viewShift < textLength(text) + 1)) {
         display->draw(':');
         cursorCol++;
     }
 
     // Draw value if present
     if (value) {
-        uint8_t textLen = strlen(text);
+        size_t textLen = textLength(text);
         uint8_t valueViewShift = (viewShift > textLen) ? viewShift - textLen - 1 : 0;
         drawText(value, cursorCol, valueViewShift);
     }
@@ -75,21 +75,32 @@ void CharacterDisplayRenderer::drawItem(const char* text, const char* value, boo
     if (hasFocus) moveCursor(cursorColEnd, cursorRow);
 }
 
-void CharacterDisplayRenderer::drawText(const char* text, uint8_t& col, uint8_t shift) {
-    // Pointer to the current character in the text
-    const char* textPtr = text;
+uint8_t CharacterDisplayRenderer::textUnitSize(const char* text) const {
+    return text && *text ? static_cast<const CharacterDisplayInterface*>(display)->textUnitSize(text) : 0;
+}
 
-    // If the renderer has focus, adjust the text pointer based on the shift value
-    if (hasFocus) {
-        uint8_t textLen = strlen(text);
-        // Move the text pointer forward by 'shift' characters, if within bounds
-        textPtr = (shift < textLen) ? textPtr + shift : NULL;
+size_t CharacterDisplayRenderer::textLength(const char* text) const {
+    size_t cells = 0;
+    while (text && *text) {
+        text += textUnitSize(text);
+        ++cells;
     }
+    return cells;
+}
 
-    // Draw characters from the text until we reach the end of the available columns or the end of the text
-    while (col < availableColumns && textPtr && *textPtr) {
-        display->draw(*textPtr++);  // Draw the current character and move to the next
-        col++;                      // Move to the next column
+void CharacterDisplayRenderer::drawText(const char* text, uint8_t& col, uint8_t shift) {
+    if (!text) return;
+    auto* characterDisplay = static_cast<CharacterDisplayInterface*>(display);
+    if (hasFocus) {
+        while (shift && *text) {
+            text += characterDisplay->textUnitSize(text);
+            --shift;
+        }
+    }
+    while (col < availableColumns && *text) {
+        characterDisplay->drawTextUnit(text);
+        text += characterDisplay->textUnitSize(text);
+        ++col;
     }
 }
 

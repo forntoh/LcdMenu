@@ -122,6 +122,9 @@ class MenuRenderer {
      */
     uint8_t getCursorRow() const;
 
+    /** Whether the row currently being drawn is the selected menu item. */
+    bool isFocused() const { return hasFocus; }
+
     /**
      * @brief Gets the maximum number of rows in the display.
      * @return Maximum number of rows.
@@ -157,6 +160,12 @@ class MenuRenderer {
      * @return The horizontal space available for displaying content.
      */
     virtual uint8_t getEffectiveCols() const = 0;
+
+    // Bytes occupied by one display cell; legacy renderers use one byte.
+    virtual uint8_t textUnitSize(const char* text) const { return text && *text ? 1 : 0; }
+
+    // Label length in display cells (legacy renderers retain byte semantics).
+    virtual size_t textLength(const char* text) const { return text ? strlen(text) : 0; }
 };
 
 #endif  // MENU_RENDERER_H

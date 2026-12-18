@@ -226,11 +226,18 @@ class ItemInput : public MenuItem, public GraphicalMenuItem {
         }
 
         const uint8_t viewSize = getViewSize(renderer);
-        char* vbuf = new char[viewSize + 1];
-        if (viewSize > 0) {
-            substring(value, view, viewSize, vbuf);
+        // The input editor retains byte indices. Only read-only drawing clips
+        // by display cells, so multibyte text is not cut in the middle.
+        const size_t length = strlen(value);
+        const char* start = value + (view < length ? view : length);
+        const bool editingThisItem = MenuItem::isEditing() && renderer->isFocused();
+        size_t byteCount = 0;
+        for (uint8_t cell = 0; cell < viewSize && start[byteCount]; ++cell) {
+            byteCount += editingThisItem ? 1 : renderer->textUnitSize(start + byteCount);
         }
-        vbuf[viewSize] = '\0';
+        char* vbuf = new char[byteCount + 1];
+        memcpy(vbuf, start, byteCount);
+        vbuf[byteCount] = '\0';
         renderer->drawItem(text, vbuf);
         delete[] vbuf;
     }

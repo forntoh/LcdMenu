@@ -19,6 +19,15 @@ class CharacterDisplayInterface : public DisplayInterface {
      */
     virtual ~CharacterDisplayInterface() {}
 
+    // Legacy displays use one byte per cell. Opt-in adapters can consume a
+    // complete encoded text unit while still emitting exactly one LCD cell.
+    virtual uint8_t textUnitSize(const char* text) const {
+        return *text ? 1 : 0;
+    }
+    virtual void drawTextUnit(const char* text) {
+        draw(static_cast<uint8_t>(*text));
+    }
+
     /**
      * @brief Creates a custom character on the display.
      *
